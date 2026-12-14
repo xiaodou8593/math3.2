@@ -1,0 +1,6 @@
+#math:sum_sines/doc.mcfo
+
+# sum_sines临时对象
+_this:{
+	sines:[storage math:io sine_waves,ListFloat]
+}
