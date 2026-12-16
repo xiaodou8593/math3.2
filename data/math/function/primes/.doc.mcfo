@@ -1,0 +1,6 @@
+#math:primes/doc.mcfo
+
+# primes临时对象
+_this:{
+	primes:[storage math:io primes,ListVoid]
+}

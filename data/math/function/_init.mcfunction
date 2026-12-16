@@ -25,6 +25,7 @@ data modify storage math:io translation set value [0.0f,0.0f,0.0f]
 
 # 初始化子模块
 function math:float/init
+function math:primes/init
 function math:sum_sines/init
 
 # 初始化记录

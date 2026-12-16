@@ -1,0 +1,19 @@
+{
+	"type":"div",
+	"left":{
+		"type":"add",
+		"inputs":[
+			"math:sum_sines/_calc_value_25",
+			{
+				"type":"storage",
+				"storage":"math:io",
+				"path":"input_base"
+			}
+		]
+	},
+	"right":{
+		"type":"storage",
+		"storage":"math:io",
+		"path":"input_delta"
+	}
+}
